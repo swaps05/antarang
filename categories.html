@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>सर्व कथा - अंतरंग</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/categories.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top shadow-sm bg-white">
+    <div class="container">
+      <a class="navbar-brand brand-name" href="index.html">अंतरंग</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">मुख्यपृष्ठ</a></li>
+          <li class="nav-item"><a class="nav-link active" href="categories.html">सर्व कथा</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">आमच्याबद्दल</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">संपर्क</a></li>
+        </ul>
+        <form class="d-flex ms-lg-3 mt-2 mt-lg-0" role="search" id="search-form">
+          <input class="form-control form-control-sm search-input" type="search" id="search-input" placeholder="कथा शोधा..."/>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="cat-hero py-5">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">सर्व कथा</span>
+        <h1 class="section-title mt-2">तुमची आवडती कथा शोधा</h1>
+        <p class="text-muted">५०० पेक्षा जास्त मराठी कथा — एकाच ठिकाणी</p>
+      </div>
+
+      <!-- SEARCH BAR -->
+      <div class="row justify-content-center mt-4">
+        <div class="col-md-6">
+          <div class="search-bar-wrapper">
+            <i class="bi bi-search search-icon-inside"></i>
+            <input type="text" class="form-control search-bar-big" id="main-search" placeholder="कथेचे नाव, लेखक किंवा विषय शोधा..."/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER TABS -->
+  <section class="filter-section py-3 bg-white border-bottom sticky-filters">
+    <div class="container">
+      <div class="d-flex align-items-center gap-2 flex-wrap">
+        <span class="filter-label">श्रेणी:</span>
+        <div class="filter-tabs d-flex gap-2 flex-wrap" id="filter-tabs">
+          <button class="filter-tab active" data-cat="all">सर्व</button>
+          <button class="filter-tab" data-cat="romance">❤️ प्रेमकथा</button>
+          <button class="filter-tab" data-cat="mystery">🔍 रहस्य</button>
+          <button class="filter-tab" data-cat="thriller">⚡ थरार</button>
+          <button class="filter-tab" data-cat="comedy">😄 विनोदी</button>
+          <button class="filter-tab" data-cat="historical">🏛️ ऐतिहासिक</button>
+          <button class="filter-tab" data-cat="horror">👻 भयकथा</button>
+        </div>
+        <div class="ms-auto d-flex align-items-center gap-2">
+          <span class="filter-label">क्रमवारी:</span>
+          <select class="form-select form-select-sm sort-select" id="sort-select">
+            <option value="newest">नवीन आधी</option>
+            <option value="popular">लोकप्रिय</option>
+            <option value="readtime">कमी वेळ</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES GRID -->
+  <section class="py-5">
+    <div class="container">
+
+      <!-- Results count -->
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <p class="text-muted small mb-0"><span id="result-count">12</span> कथा सापडल्या</p>
+      </div>
+
+      <div class="row g-4" id="stories-grid">
+
+        <!-- Story Card 1 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="romance" data-title="पाऊस आणि तू" data-time="8">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-romance">❤️ प्रेमकथा</span>
+                <span class="read-time"><i class="bi bi-clock"></i> ८ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">पाऊस आणि तू</h5>
+              <p class="story-excerpt-sm">पावसाळ्याच्या त्या संध्याकाळी ती खिडकीजवळ बसली होती. बाहेर धुवाधार पाऊस, आणि मनात त्याच्या आठवणींचा पूर...</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">स</div>
+                  <span class="author-name-sm">सुनील देशमुख</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> २.५K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> ३२१</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 2 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="mystery" data-title="बंद दाराचे रहस्य" data-time="5">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-mystery">🔍 रहस्य</span>
+                <span class="read-time"><i class="bi bi-clock"></i> ५ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">बंद दाराचे रहस्य</h5>
+              <p class="story-excerpt-sm">त्या जुन्या वाड्यात प्रवेश केल्यावर त्याला जाणवलं — कुणीतरी त्याची वाट पाहत आहे...</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">र</div>
+                  <span class="author-name-sm">राहुल जोशी</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> १.८K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> २१०</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 3 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="thriller" data-title="शेवटची रात्र" data-time="6">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-thriller">⚡ थरार</span>
+                <span class="read-time"><i class="bi bi-clock"></i> ६ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">शेवटची रात्र</h5>
+              <p class="story-excerpt-sm">तो जेव्हा घरी परतला, तेव्हा सर्व काही बदललेलं होतं. घराचा दरवाजा उघडाच होता...</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">अ</div>
+                  <span class="author-name-sm">अमित पाटील</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> ३.१K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> ४०५</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 4 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="comedy" data-title="गावाकडचा जावई" data-time="4">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-comedy">😄 विनोदी</span>
+                <span class="read-time"><i class="bi bi-clock"></i> ४ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">गावाकडचा जावई</h5>
+              <p class="story-excerpt-sm">शहरातून आलेल्या जावयाने गावात पहिल्याच दिवशी जे केलं त्याने सगळ्यांना हसवलं...</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">प</div>
+                  <span class="author-name-sm">प्रिया कुलकर्णी</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> २.२K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> २८७</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 5 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="historical" data-title="शिवरायांची तलवार" data-time="10">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-historical">🏛️ ऐतिहासिक</span>
+                <span class="read-time"><i class="bi bi-clock"></i> १० मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">शिवरायांची तलवार</h5>
+              <p class="story-excerpt-sm">ती तलवार फक्त धातूची नव्हती — त्यात एक युगाचा इतिहास दडला होता.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">म</div>
+                  <span class="author-name-sm">महेश शिंदे</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> ४.७K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> ५६२</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 6 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="horror" data-title="आरशातील सावली" data-time="7">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-horror">👻 भयकथा</span>
+                <span class="read-time"><i class="bi bi-clock"></i> ७ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">आरशातील सावली</h5>
+              <p class="story-excerpt-sm">रात्री बारा वाजता आरशात दिसणारी ती आकृती कोण होती?</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">न</div>
+                  <span class="author-name-sm">नेहा गायकवाड</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> ३.९K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> ४४१</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 7 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="romance" data-title="एक अनोळखी क्षण" data-time="5">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-romance">❤️ प्रेमकथा</span>
+                <span class="read-time"><i class="bi bi-clock"></i> ५ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">एक अनोळखी क्षण</h5>
+              <p class="story-excerpt-sm">ट्रेनमध्ये झालेली ती भेट — दोन मिनिटांची, पण आयुष्यभर लक्षात राहणारी.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">स</div>
+                  <span class="author-name-sm">सोनाली वाघ</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> १.५K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> १८९</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 8 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="mystery" data-title="हरवलेली डायरी" data-time="9">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-mystery">🔍 रहस्य</span>
+                <span class="read-time"><i class="bi bi-clock"></i> ९ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">हरवलेली डायरी</h5>
+              <p class="story-excerpt-sm">त्या जुन्या डायरीत लिहिलेलं प्रत्येक भविष्य खरं ठरत होतं — आणि पुढचं पान रिकामं होतं.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">क</div>
+                  <span class="author-name-sm">किरण मोरे</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> २.८K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> ३३४</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 9 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="thriller" data-title="अज्ञात कॉल" data-time="6">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-thriller">⚡ थरार</span>
+                <span class="read-time"><i class="bi bi-clock"></i> ६ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">अज्ञात कॉल</h5>
+              <p class="story-excerpt-sm">रात्री तीन वाजता आलेला तो कॉल — आवाज ओळखीचा होता, पण माणूस तीन वर्षांपूर्वी मेला होता.</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">व</div>
+                  <span class="author-name-sm">विकास नाईक</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> ५.२K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> ६१२</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 10 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="comedy" data-title="WhatsApp वाला प्रेम" data-time="3">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-comedy">😄 विनोदी</span>
+                <span class="read-time"><i class="bi bi-clock"></i> ३ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">WhatsApp वाला प्रेम</h5>
+              <p class="story-excerpt-sm">चुकीच्या नंबरवर गेलेला message आणि सुरू झालेली एक गोड गोष्ट...</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">आ</div>
+                  <span class="author-name-sm">आकाश देसाई</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> ६.१K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> ७२३</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 11 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="historical" data-title="राणीचा निर्णय" data-time="12">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-historical">🏛️ ऐतिहासिक</span>
+                <span class="read-time"><i class="bi bi-clock"></i> १२ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">राणीचा निर्णय</h5>
+              <p class="story-excerpt-sm">लक्ष्मीबाईंनी तो निर्णय घेतला तेव्हा संपूर्ण दरबार स्तब्ध झाला होता...</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">श</div>
+                  <span class="author-name-sm">शोभा तांबे</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> ३.३K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> ३९८</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <!-- Story Card 12 -->
+        <div class="col-md-6 col-lg-4 story-item" data-cat="horror" data-title="रात्रीचा प्रवास" data-time="8">
+          <a href="story.html" class="story-grid-card-link text-decoration-none">
+            <div class="story-grid-card h-100 p-4 rounded-3 bg-white">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge-category badge-horror">👻 भयकथा</span>
+                <span class="read-time"><i class="bi bi-clock"></i> ८ मिनिटे</span>
+              </div>
+              <h5 class="story-title-sm mt-2">रात्रीचा प्रवास</h5>
+              <p class="story-excerpt-sm">त्या एसटी बसमध्ये रात्री बारानंतर चढलेला प्रवासी — कंडक्टरने तिकीट मागितलं तेव्हा...</p>
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="author-avatar-sm">ध</div>
+                  <span class="author-name-sm">धनंजय भोसले</span>
+                </div>
+                <div class="d-flex gap-3">
+                  <span class="meta-item"><i class="bi bi-eye"></i> ७.४K</span>
+                  <span class="meta-item"><i class="bi bi-heart"></i> ८८१</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- No results message -->
+      <div id="no-results" class="text-center py-5 d-none">
+        <div style="font-size:3rem">📭</div>
+        <h5 class="mt-3">कोणतीही कथा सापडली नाही</h5>
+        <p class="text-muted">वेगळा शब्द वापरून शोधा</p>
+      </div>
+
+      <!-- Load More -->
+      <div class="text-center mt-5" id="load-more-wrapper">
+        <button class="btn btn-outline-dark btn-lg px-5" id="load-more">
+          आणखी कथा पहा <i class="bi bi-arrow-down"></i>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-section pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-md-4">
+          <h5 class="brand-name-footer">अंतरंग</h5>
+          <p class="text-muted mt-2">उत्कृष्ट मराठी कथांचे घर.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="https://t.me/yourchannel" class="social-icon"><i class="bi bi-telegram"></i></a>
+            <a href="https://instagram.com/yourpage" class="social-icon"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-2">
+          <h6 class="footer-heading">श्रेणी</h6>
+          <ul class="footer-links">
+            <li><a href="#">प्रेमकथा</a></li>
+            <li><a href="#">रहस्य</a></li>
+            <li><a href="#">थरार</a></li>
+            <li><a href="#">विनोदी</a></li>
+            <li><a href="#">भयकथा</a></li>
+          </ul>
+        </div>
+        <div class="col-md-2">
+          <h6 class="footer-heading">दुवे</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">मुख्यपृष्ठ</a></li>
+            <li><a href="about.html">आमच्याबद्दल</a></li>
+            <li><a href="contact.html">संपर्क</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="footer-heading">Subscribe करा</h6>
+          <div class="input-group mt-2">
+            <input type="email" class="form-control" placeholder="तुमचा email"/>
+            <button class="btn btn-accent">Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <hr/>
+      <p class="text-center text-muted small mb-0">&copy; २०२६ अंतरंग. सर्व हक्क राखीव.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/categories.js"></script>
+</body>
+</html>

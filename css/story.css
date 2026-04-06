@@ -1,0 +1,210 @@
+/* ===== PROGRESS BAR ===== */
+#reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: var(--accent);
+  width: 0%;
+  z-index: 9999;
+  transition: width 0.1s linear;
+}
+
+/* ===== STORY HEADER ===== */
+.story-header {
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.breadcrumb-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.2s;
+}
+
+.breadcrumb-link:hover { color: var(--accent); }
+
+.story-main-title {
+  font-family: 'Tiro Devanagari Marathi', serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.story-tagline {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-top: 8px;
+  font-style: italic;
+}
+
+.author-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.author-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+.publish-date {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.meta-divider {
+  width: 1px;
+  height: 30px;
+  background: #e0e0e0;
+}
+
+.meta-item {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ===== READER CONTROLS ===== */
+.reader-controls { gap: 6px; }
+
+.ctrl-btn {
+  border: 1.5px solid #e0e0e0;
+  background: #fff;
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--text-primary);
+  transition: all 0.2s;
+}
+
+.ctrl-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ===== STORY TEXT ===== */
+.story-text {
+  font-family: 'Tiro Devanagari Marathi', serif;
+  font-size: 1.15rem;
+  line-height: 2;
+  color: #2d2d2d;
+}
+
+.story-text p {
+  margin-bottom: 1.4rem;
+}
+
+.story-end {
+  text-align: center;
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 1rem;
+  margin-top: 2rem;
+  letter-spacing: 2px;
+}
+
+/* ===== DARK MODE ===== */
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode .navbar,
+body.dark-mode .story-header {
+  background: #1e1e1e !important;
+  border-color: #333 !important;
+}
+
+body.dark-mode .story-text { color: #d0d0d0; }
+body.dark-mode .ctrl-btn { background: #1e1e1e; border-color: #444; color: #e0e0e0; }
+body.dark-mode .story-card-small,
+body.dark-mode .related-card { background: #1e1e1e; border-color: #333; }
+body.dark-mode .brand-name { color: var(--accent) !important; }
+
+/* ===== LIKE & SHARE ===== */
+.btn-like {
+  border: 1.5px solid #e0e0e0;
+  background: #fff;
+  border-radius: 24px;
+  padding: 8px 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.btn-like:hover,
+.btn-like.liked {
+  background: #fff0f1;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.share-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  text-decoration: none;
+  border: 1.5px solid #e0e0e0;
+  background: #fff;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.share-btn.telegram:hover { border-color: #0088cc; color: #0088cc; }
+.share-btn.instagram:hover { border-color: #e1306c; color: #e1306c; }
+.share-btn.copy:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ===== RELATED STORIES ===== */
+.related-card {
+  border: 1.5px solid #f0f0f0;
+  color: var(--text-primary);
+  transition: all 0.2s;
+}
+
+.related-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+  color: var(--text-primary);
+}
+
+.related-icon { font-size: 1.8rem; }
+
+.related-title {
+  font-family: 'Tiro Devanagari Marathi', serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+/* ===== INLINE JOIN BOX ===== */
+.inline-join-box {
+  background: #f0f8ff;
+  border: 1.5px solid #b8d9f0;
+}

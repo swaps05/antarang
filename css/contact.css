@@ -1,0 +1,143 @@
+.contact-hero {
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.contact-info-card {
+  background: #fff;
+  border: 1.5px solid #f0f0f0;
+  transition: all 0.2s;
+}
+
+.contact-info-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+}
+
+.contact-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #fff0f1;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.contact-icon-box.telegram-icon { background: #e8f5ff; color: #0088cc; }
+.contact-icon-box.instagram-icon { background: #fce4ec; color: #e1306c; }
+
+.contact-info-title {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.submission-note {
+  background: #fff9e6;
+  border: 1.5px solid #ffe08a;
+}
+
+.contact-form-box {
+  background: #fff;
+  border: 1.5px solid #f0f0f0;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+
+.contact-label {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.contact-input {
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.92rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.contact-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(230,57,70,0.1);
+  outline: none;
+}
+
+.invalid-msg {
+  color: var(--accent);
+  font-size: 0.78rem;
+  margin-top: 4px;
+  display: none;
+}
+
+.invalid-msg.show { display: block; }
+
+.file-upload-box {
+  border: 2px dashed #e0e0e0;
+  background: #fafafa;
+  transition: border-color 0.2s;
+  cursor: pointer;
+}
+
+.file-upload-box:hover,
+.file-upload-box.dragover {
+  border-color: var(--accent);
+  background: #fff0f1;
+}
+
+.file-upload-icon {
+  font-size: 2rem;
+  color: var(--text-muted);
+}
+
+.file-name-tag {
+  background: #fff0f1;
+  color: var(--accent);
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* FAQ */
+.faq-item {
+  overflow: hidden;
+}
+
+.faq-btn {
+  font-family: 'Tiro Devanagari Marathi', serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  background: #fff;
+  box-shadow: none;
+  padding: 16px 20px;
+}
+
+.faq-btn:not(.collapsed) {
+  color: var(--accent);
+  background: #fff0f1;
+  box-shadow: none;
+}
+
+.faq-btn::after {
+  filter: none;
+}
+
+.faq-btn:not(.collapsed)::after {
+  filter: invert(27%) sepia(90%) saturate(1500%) hue-rotate(330deg);
+}
+
+.faq-body {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+  padding: 0 20px 16px;
+}

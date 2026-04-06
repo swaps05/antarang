@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>संपर्क - अंतरंग</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/contact.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top shadow-sm bg-white">
+    <div class="container">
+      <a class="navbar-brand brand-name" href="index.html">अंतरंग</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">मुख्यपृष्ठ</a></li>
+          <li class="nav-item"><a class="nav-link" href="categories.html">सर्व कथा</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">आमच्याबद्दल</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">संपर्क</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="contact-hero py-5">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">संपर्क</span>
+        <h1 class="section-title mt-2">आमच्याशी बोला</h1>
+        <p class="text-muted">प्रश्न, सूचना किंवा तुमची कथा पाठवायची आहे? आम्ही नेहमी उपलब्ध आहोत.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- LEFT: Contact Info -->
+        <div class="col-lg-4">
+          <h4 class="section-title mb-4">संपर्काचे मार्ग</h4>
+
+          <div class="contact-info-card p-4 rounded-3 mb-3 d-flex gap-3 align-items-start">
+            <div class="contact-icon-box">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+            <div>
+              <h6 class="contact-info-title">Email</h6>
+              <p class="text-muted small mb-0">antarang@gmail.com</p>
+              <p class="text-muted small">सामान्यतः २४ तासांत उत्तर</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card p-4 rounded-3 mb-3 d-flex gap-3 align-items-start">
+            <div class="contact-icon-box telegram-icon">
+              <i class="bi bi-telegram"></i>
+            </div>
+            <div>
+              <h6 class="contact-info-title">Telegram</h6>
+              <p class="text-muted small mb-0">@antarang_marathi</p>
+              <a href="https://t.me/yourchannel" target="_blank" class="btn btn-telegram btn-sm mt-2">
+                <i class="bi bi-telegram"></i> Join करा
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-info-card p-4 rounded-3 mb-3 d-flex gap-3 align-items-start">
+            <div class="contact-icon-box instagram-icon">
+              <i class="bi bi-instagram"></i>
+            </div>
+            <div>
+              <h6 class="contact-info-title">Instagram</h6>
+              <p class="text-muted small mb-0">@antarang.marathi</p>
+              <a href="https://instagram.com/yourpage" target="_blank" class="btn btn-instagram btn-sm mt-2">
+                <i class="bi bi-instagram"></i> Follow करा
+              </a>
+            </div>
+          </div>
+
+          <!-- Story submission note -->
+          <div class="submission-note p-4 rounded-3 mt-4">
+            <h6 class="fw-700 mb-2">✍️ कथा पाठवायची आहे?</h6>
+            <p class="text-muted small mb-0">खालील फॉर्म भरा आणि तुमची कथा attach करा. आमची टीम ३-५ दिवसांत संपर्क करेल.</p>
+          </div>
+        </div>
+
+        <!-- RIGHT: Contact Form -->
+        <div class="col-lg-8">
+          <div class="contact-form-box p-5 rounded-3">
+            <h4 class="section-title mb-4">संदेश पाठवा</h4>
+
+            <!-- Success message (hidden by default) -->
+            <div id="success-msg" class="alert alert-success d-none" role="alert">
+              <i class="bi bi-check-circle-fill me-2"></i>
+              तुमचा संदेश यशस्वीरित्या पाठवला गेला! आम्ही लवकरच संपर्क करू.
+            </div>
+
+            <div id="contact-form">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label contact-label">पूर्ण नाव *</label>
+                  <input type="text" class="form-control contact-input" id="name" placeholder="तुमचे नाव"/>
+                  <div class="invalid-msg" id="name-err">कृपया नाव टाका</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label contact-label">Email *</label>
+                  <input type="email" class="form-control contact-input" id="email" placeholder="email@example.com"/>
+                  <div class="invalid-msg" id="email-err">कृपया valid email टाका</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label contact-label">विषय *</label>
+                  <select class="form-select contact-input" id="subject">
+                    <option value="">विषय निवडा...</option>
+                    <option value="story">कथा पाठवायची आहे</option>
+                    <option value="feedback">अभिप्राय द्यायचा आहे</option>
+                    <option value="advertise">जाहिरात / Sponsorship</option>
+                    <option value="other">इतर</option>
+                  </select>
+                  <div class="invalid-msg" id="subject-err">कृपया विषय निवडा</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label contact-label">संदेश *</label>
+                  <textarea class="form-control contact-input" id="message" rows="5" placeholder="तुमचा संदेश इथे लिहा..."></textarea>
+                  <div class="invalid-msg" id="message-err">कृपया संदेश लिहा</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label contact-label">कथा संलग्न करा (optional)</label>
+                  <div class="file-upload-box rounded-3 p-4 text-center" id="file-drop-zone">
+                    <i class="bi bi-cloud-upload file-upload-icon"></i>
+                    <p class="text-muted small mt-2 mb-1">फाईल drag & drop करा किंवा</p>
+                    <label class="btn btn-outline-dark btn-sm" style="cursor:pointer;">
+                      फाईल निवडा
+                      <input type="file" id="file-input" accept=".pdf,.doc,.docx,.txt" style="display:none"/>
+                    </label>
+                    <p class="text-muted" style="font-size:0.75rem; margin-top:8px;">PDF, DOC, DOCX, TXT — max 5MB</p>
+                    <div id="file-name" class="file-name-tag d-none mt-2"></div>
+                  </div>
+                </div>
+                <div class="col-12 mt-2">
+                  <button class="btn btn-accent btn-lg w-100" id="submit-btn">
+                    संदेश पाठवा <i class="bi bi-send ms-1"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title mt-2">वारंवार विचारले जाणारे प्रश्न</h2>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion faq-accordion" id="faqAccordion">
+
+            <div class="accordion-item faq-item mb-3 rounded-3 border">
+              <h2 class="accordion-header">
+                <button class="accordion-button faq-btn collapsed rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  माझी कथा अंतरंगवर कशी प्रकाशित होईल?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faq-body">
+                  वरील फॉर्मद्वारे तुमची कथा पाठवा. आमची संपादकीय टीम ती वाचेल आणि ३-५ दिवसांत तुम्हाला email करेल. स्वीकृत कथा एका आठवड्यात प्रकाशित केली जाईल.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item mb-3 rounded-3 border">
+              <h2 class="accordion-header">
+                <button class="accordion-button faq-btn collapsed rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  कथा कोणत्या भाषेत असावी?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faq-body">
+                  अंतरंग हे संपूर्णपणे मराठी व्यासपीठ आहे. कथा मराठीत असणे आवश्यक आहे. देवनागरी लिपीत लिहिणे पसंत आहे.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item mb-3 rounded-3 border">
+              <h2 class="accordion-header">
+                <button class="accordion-button faq-btn collapsed rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  कथा प्रकाशित केल्यावर मला पैसे मिळतील का?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faq-body">
+                  सध्या आम्ही लेखकांना मानधन देत नाही, पण तुमची कथा ५०,००० पेक्षा जास्त वाचकांपर्यंत पोहोचते. भविष्यात लेखक महोत्सव आणि मानधन योजना सुरू करण्याचा आमचा विचार आहे.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item faq-item mb-3 rounded-3 border">
+              <h2 class="accordion-header">
+                <button class="accordion-button faq-btn collapsed rounded-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  कथेची किमान/कमाल लांबी किती असावी?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body faq-body">
+                  किमान ५०० शब्द आणि कमाल ५,००० शब्द. मालिका कथांसाठी प्रत्येक भाग ५०० ते २,००० शब्दांचा असावा.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-section pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-md-4">
+          <h5 class="brand-name-footer">अंतरंग</h5>
+          <p class="text-muted mt-2">उत्कृष्ट मराठी कथांचे घर.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="https://t.me/yourchannel" class="social-icon"><i class="bi bi-telegram"></i></a>
+            <a href="https://instagram.com/yourpage" class="social-icon"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-2">
+          <h6 class="footer-heading">श्रेणी</h6>
+          <ul class="footer-links">
+            <li><a href="categories.html">प्रेमकथा</a></li>
+            <li><a href="categories.html">रहस्य</a></li>
+            <li><a href="categories.html">थरार</a></li>
+            <li><a href="categories.html">विनोदी</a></li>
+            <li><a href="categories.html">भयकथा</a></li>
+          </ul>
+        </div>
+        <div class="col-md-2">
+          <h6 class="footer-heading">दुवे</h6>
+          <ul class="footer-links">
+            <li><a href="index.html">मुख्यपृष्ठ</a></li>
+            <li><a href="about.html">आमच्याबद्दल</a></li>
+            <li><a href="contact.html">संपर्क</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="footer-heading">Subscribe करा</h6>
+          <div class="input-group mt-2">
+            <input type="email" class="form-control" placeholder="तुमचा email"/>
+            <button class="btn btn-accent">Subscribe</button>
+          </div>
+        </div>
+      </div>
+      <hr/>
+      <p class="text-center text-muted small mb-0">&copy; २०२६ अंतरंग. सर्व हक्क राखीव.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
